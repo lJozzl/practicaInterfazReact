@@ -1,0 +1,9 @@
+.container{
+    display: flex;
+    background-color: gray;
+    flex-direction: row;
+}
+
+.section{
+    background-color: brown;
+}

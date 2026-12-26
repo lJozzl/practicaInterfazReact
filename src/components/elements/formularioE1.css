@@ -1,0 +1,134 @@
+.form {
+    width: min(420px, 100%);
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #0831d9;
+    border-radius: 8px 8px 3px 3px;
+    background: #ece9d8;
+    box-shadow: 2px 2px 0 #777777;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #000000;
+    font-family: Tahoma, "MS Sans Serif", Arial, sans-serif;
+    font-size: 13px;
+}
+
+.tituloPrincipal {
+    margin: -14px -14px 2px;
+    padding: 5px 8px;
+    border: 1px solid #0831d9;
+    border-radius: 7px 7px 0 0;
+    background: linear-gradient(#0a92ef 0%, #166ad8 45%, #0b4ec9 55%, #166ad8 100%);
+    color: #ffffff;
+    font-family: Tahoma, "MS Sans Serif", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 18px;
+    text-shadow: 1px 1px #0b2a78;
+}
+
+.form__grupo,
+.combo__grupo,
+.textarea__grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form__titulo,
+.combo__titulo,
+.textarea__titulo,
+.comand {
+    color: #000000;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.form__input,
+.combo__select,
+.textarea {
+    box-sizing: border-box;
+    border: 1px solid #7f9db9;
+    border-top-color: #404040;
+    border-left-color: #404040;
+    border-radius: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: inherit;
+    font-size: 13px;
+    box-shadow: inset 1px 1px 0 #808080;
+}
+
+.form__input,
+.combo__select {
+    width: 100%;
+    height: 24px;
+    padding: 2px 4px;
+}
+
+.textarea {
+    width: 100%;
+    min-height: 96px;
+    padding: 4px;
+    resize: vertical;
+}
+
+.form__input:focus,
+.combo__select:focus,
+.textarea:focus {
+    outline: 1px dotted #000000;
+    outline-offset: -3px;
+}
+
+.multiple__grupo {
+    margin: 0;
+    padding: 8px 10px;
+    border: 1px solid #aca899;
+    border-radius: 0;
+    background: #ece9d8;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    box-sizing: border-box;
+}
+
+.multiple__opcion {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.multiple__input {
+    width: 13px;
+    height: 13px;
+    margin: 0;
+    accent-color: #316ac5;
+}
+
+.multiple__label {
+    color: #000000;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: default;
+}
+
+.submitButton {
+    align-self: flex-end;
+    min-width: 75px;
+    min-height: 23px;
+    padding: 2px 10px;
+    border: 1px solid #003c74;
+    border-radius: 3px;
+    background: #ece9d8;
+    color: #000000;
+    font-family: inherit;
+    font-size: 13px;
+    box-shadow: inset 1px 1px #ffffff, inset -1px -1px #aca899;
+    cursor: default;
+}
+
+.submitButton:active {
+    box-shadow: inset 1px 1px #aca899, inset -1px -1px #ffffff;
+}

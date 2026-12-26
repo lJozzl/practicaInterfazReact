@@ -1,0 +1,92 @@
+.tabla {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid #d9d9e2;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #2f2f36;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 8px 24px rgba(47, 27, 37, 0.12);
+}
+
+.tabla__caption {
+    padding: 14px 16px;
+    caption-side: top;
+    color: #2f1b25;
+    background: #f8eff3;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.tabla__head {
+    background: #6b4c57;
+    color: #ffffff;
+}
+
+.tabla__th,
+.tabla__td {
+    padding: 10px 12px;
+    border-right: 1px solid #e5e5eb;
+    border-bottom: 1px solid #e5e5eb;
+    text-align: left;
+}
+
+.tabla__th:last-child,
+.tabla__td:last-child {
+    border-right: 0;
+}
+
+.tabla__th {
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    text-transform: capitalize;
+}
+
+.tabla__body .tabla__row:nth-child(even) {
+    background: #faf7f8;
+}
+
+.tabla__body .tabla__row:hover {
+    background: #f3eaf0;
+}
+
+.tabla__body .tabla__row:last-child .tabla__td,
+.tabla__foot .tabla__row:last-child .tabla__td {
+    border-bottom: 0;
+}
+
+.tabla__foot {
+    background: #f1edf0;
+    font-weight: 700;
+}
+
+.tabla__total {
+    text-align: right;
+}
+
+.tabla__total-count {
+    color: #6b4c57;
+}
+
+.tabla__actions {
+    white-space: nowrap;
+    text-align: center;
+}
+
+.tabla__action {
+    margin: 2px;
+    padding: 5px 8px;
+    border: 1px solid #b8aab0;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #2f1b25;
+    font: inherit;
+    cursor: pointer;
+}
+
+.tabla__action:hover {
+    background: #f3eaf0;
+}

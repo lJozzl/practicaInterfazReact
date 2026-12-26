@@ -1,0 +1,61 @@
+.tarjeta {
+    width: min(320px, 100%);
+    padding: 12px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;
+
+}
+
+.tarjeta > div {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.sec__titulo {
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+}
+
+.mainTitle {
+    margin: 0;
+    color: #2f1b25;
+    font-family: Arial, sans-serif;
+    font-size: 1.6rem;
+}
+
+.sec__img {
+    width: 100%;
+    padding: 0;
+}
+
+.img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.sec__datos {
+    width: 100%;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px 14px;
+    align-items: center;
+    color: #2f1b25;
+    font-family: Arial, sans-serif;
+}
+
+.titulo___datos {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.dato {
+    font-size: 0.95rem;
+}

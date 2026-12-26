@@ -1,0 +1,138 @@
+.form {
+    width: min(360px, 100%);
+    padding: 24px;
+    border-radius: 16px;
+    background-color: #adadad;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+    color: #2f1b25;
+    font-family: Arial, sans-serif;
+}
+
+.tituloPrincipal {
+    margin: 0 0 8px;
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.form__grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form__titulo {
+    font-weight: 600;
+}
+
+.form__input,
+.combo__select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #c7c7c7;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+.form__input:focus,
+.combo__select:focus {
+    border-color: #636363;
+    outline: 2px solid rgba(99, 99, 99, 0.2);
+}
+
+.combo__grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.combo__titulo {
+    color: #2f1b25;
+}
+
+.combo__select {
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+.multiple__grupo {
+    margin: 0;
+    padding: 12px;
+    border: 1px solid #c7c7c7;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.comand {
+    color: #2f1b25;
+    font-weight: 600;
+}
+
+.multiple__opcion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.multiple__input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #2f1b25;
+    cursor: pointer;
+}
+
+.multiple__label {
+    color: #2f1b25;
+    cursor: pointer;
+}
+
+.textarea__grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.textarea__titulo {
+    color: #2f1b25;
+}
+
+.textarea {
+    width: 100%;
+    min-height: 96px;
+    padding: 10px 12px;
+    border: 1px solid #c7c7c7;
+    border-radius: 8px;
+    box-sizing: border-box;
+    resize: vertical;
+    background-color: #ffffff;
+    color: #2f1b25;
+    font: inherit;
+}
+
+.textarea:focus {
+    border-color: #636363;
+    outline: 2px solid rgba(99, 99, 99, 0.2);
+}
+
+.submitButton {
+    margin-top: 8px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #2f1b25;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.submitButton:hover {
+    background-color: #4b3040;
+}

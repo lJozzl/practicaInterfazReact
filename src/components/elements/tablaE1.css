@@ -1,0 +1,110 @@
+.tabla {
+    width: 100%;
+    border: 1px solid #7f9db9;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: "Tahoma", "MS Sans Serif", Arial, sans-serif;
+    font-size: 11px;
+    box-shadow: 2px 2px 0 #c0c0c0;
+}
+
+.tabla__caption {
+    padding: 5px 8px;
+    caption-side: top;
+    border: 1px solid #0831d9;
+    border-bottom: 0;
+    color: #ffffff;
+    background:
+        linear-gradient(90deg, #0831d9 0%, #1a7de8 55%, #75b6ef 100%);
+    font-size: 12px;
+    font-weight: bold;
+    text-align: left;
+    text-shadow: 1px 1px #3156a5;
+}
+
+.tabla__head {
+    background: #ece9d8;
+    color: #000000;
+}
+
+.tabla__row {
+    background: #ffffff;
+}
+
+.tabla__th,
+.tabla__td {
+    height: 20px;
+    padding: 3px 6px;
+    border-right: 1px solid #c8c8c8;
+    border-bottom: 1px solid #c8c8c8;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.tabla__th {
+    background:
+        linear-gradient(#ffffff 0%, #ece9d8 45%, #d4d0c8 100%);
+    border-top: 1px solid #ffffff;
+    border-left: 1px solid #ffffff;
+    font-weight: bold;
+}
+
+.tabla__th:last-child,
+.tabla__td:last-child {
+    border-right: 0;
+}
+
+.tabla__body .tabla__row:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.tabla__body .tabla__row:hover {
+    background: #316ac5;
+    color: #ffffff;
+}
+
+.tabla__body .tabla__row:last-child .tabla__td,
+.tabla__foot .tabla__row:last-child .tabla__td {
+    border-bottom: 0;
+}
+
+.tabla__foot {
+    background: #ece9d8;
+    font-weight: bold;
+}
+
+.tabla__total {
+    text-align: right;
+}
+
+.tabla__total-count {
+    color: #000000;
+    text-align: right;
+}
+
+.tabla__actions {
+    white-space: nowrap;
+    text-align: center;
+}
+
+.tabla__action {
+    height: 21px;
+    margin: 0 2px;
+    padding: 1px 7px;
+    border: 1px solid #003c74;
+    border-top-color: #ffffff;
+    border-left-color: #ffffff;
+    background: #ece9d8;
+    color: #000000;
+    font-family: "Tahoma", "MS Sans Serif", Arial, sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.tabla__action:active {
+    border: 1px solid #808080;
+    border-right-color: #ffffff;
+    border-bottom-color: #ffffff;
+}
