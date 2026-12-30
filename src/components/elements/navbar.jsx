@@ -1,5 +1,7 @@
 import './navbar.css'
 import { Container, Section } from '../primitives/container';
+import { NavLink } from 'react-router-dom';
+
 export function Navbar({secciones = []}) {
   return (
     <Container>
@@ -8,7 +10,9 @@ export function Navbar({secciones = []}) {
                 {
                     secciones.map((titulo, i)=>{
                         return (
-                            <li key={i} className="lista__item">{titulo}</li>
+                            <li key={i} className="lista__item">
+                                <NavLink to={`/${titulo}`}>{titulo}</NavLink>
+                            </li>
                         );
                     })
                 }

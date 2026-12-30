@@ -1,12 +1,10 @@
 import { Container, Section } from "../primitives/container";
-import { Navbar } from "../elements/navbar"
 import { Tarjeta } from "../elements/tarjeta";
 import { Formulario, ComboBox, MutipleSelect, EspacioDeText } from "../elements/formulario";
 import { Tabla } from "../elements/tabla";
 import './vista1.css'
 
 export function Vista1(){
-    const sec = ["Inicio", "Galeria", "Monitoreo", "Musicas"];
     const camposForm = [{text: "Comida"},{text: "Nombre"}, {text: "Apellido"}, {number: "Carnet identidad"}]
     const combo = {
     bo: "Bolivia",
@@ -44,9 +42,6 @@ const api = [
 
     return (
         <Container tipo="column" color="tomato">
-            <Section>
-                <Navbar secciones={sec} />
-            </Section>
             <Section>
                  <Container tipo = "row" color = "#636363">
                    <Section className = "seccion_t1">
